@@ -1,0 +1,343 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.17.0",
+	"@generated": "Wed, 25 Nov 2026 00:51:17",
+	"created": "2026-11-25T00:51:17.466026803Z",
+	"insights":[
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "83"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "16"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.ctype.image/x-icon",
+			"description": "Percentage of endpoints with content type image/x-icon",
+			"statistic": "20"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.ctype.text/css",
+			"description": "Percentage of endpoints with content type text/css",
+			"statistic": "20"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.ctype.text/html",
+			"description": "Percentage of endpoints with content type text/html",
+			"statistic": "40"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.ctype.text/plain",
+			"description": "Percentage of endpoints with content type text/plain",
+			"statistic": "20"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "5"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "100"
+		}
+	],
+	"site":[ 
+		{
+			"@name": "https://agenda-edges-nav-ooo.trycloudflare.com",
+			"@host": "agenda-edges-nav-ooo.trycloudflare.com",
+			"@port": "443",
+			"@ssl": "true",
+			"alerts": [ 
+				{
+					"pluginid": "10035",
+					"alertRef": "10035-1",
+					"alert": "Strict-Transport-Security Header Not Set",
+					"name": "Strict-Transport-Security Header Not Set",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>",
+					"instances":[ 
+						{
+							"id": "16",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/TemplateData/favicon.ico",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/TemplateData\/favicon.ico",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "2",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/TemplateData/style.css",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/TemplateData\/style.css",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "4",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/robots.txt",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "3",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/sitemap.xml",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</p><p>https://owasp.org/www-community/Security_Headers</p><p>https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</p><p>https://caniuse.com/stricttransportsecurity</p><p>https://datatracker.ietf.org/doc/html/rfc6797</p>",
+					"cweid": "319",
+					"wascid": "15",
+					"sourceid": "1"
+				},
+				{
+					"pluginid": "10027",
+					"alertRef": "10027",
+					"alert": "Information Disclosure - Suspicious Comments",
+					"name": "Information Disclosure - Suspicious Comments",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
+					"instances":[ 
+						{
+							"id": "10",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "// user.",
+							"otherinfo": "The following pattern was used: \\bUSER\\b and was detected 3 times, the first in likely comment: \"// user.\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "12",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "his synchronization from",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"// Set this to false if you want to decouple this synchronization from\", see evidence field for the suspicious comment/snippet."
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Remove all comments that return information that may help an attacker and fix any underlying problems they refer to.</p>",
+					"otherinfo": "<p>The following pattern was used: \\bUSER\\b and was detected 3 times, the first in likely comment: \"// user.\", see evidence field for the suspicious comment/snippet.</p>",
+					"reference": "",
+					"cweid": "615",
+					"wascid": "13",
+					"sourceid": "6"
+				},
+				{
+					"pluginid": "10109",
+					"alertRef": "10109",
+					"alert": "Modern Web Application",
+					"name": "Modern Web Application",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
+					"instances":[ 
+						{
+							"id": "14",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script>\n      var canvas = document.querySelector(\"#unity-canvas\");\n\n      // Shows a temporary message banner/ribbon for a few seconds, or\n      // a permanent error message on top of the canvas if type=='error'.\n      // If type=='warning', a yellow highlight color is used.\n      // Modify or remove this function to customize the visually presented\n      // way that non-critical warnings and error messages are presented to the\n      // user.\n      function unityShowBanner(msg, type) {\n        var warningBanner = document.querySelector(\"#unity-warning\");\n        function updateBannerVisibility() {\n          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';\n        }\n        var div = document.createElement('div');\n        div.innerHTML = msg;\n        warningBanner.appendChild(div);\n        if (type == 'error') div.style = 'background: red; padding: 10px;';\n        else {\n          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';\n          setTimeout(function() {\n            warningBanner.removeChild(div);\n            updateBannerVisibility();\n          }, 5000);\n        }\n        updateBannerVisibility();\n      }\n\n      var buildUrl = \"Build\";\n      var loaderUrl = buildUrl + \"/BUILDS.loader.js\";\n      var config = {\n        arguments: [],\n        dataUrl: buildUrl + \"/BUILDS.data.br\",\n        frameworkUrl: buildUrl + \"/BUILDS.framework.js.br\",\n        codeUrl: buildUrl + \"/BUILDS.wasm.br\",\n        streamingAssetsUrl: \"StreamingAssets\",\n        companyName: \"DefaultCompany\",\n        productName: \"el-impostor-de-turing\",\n        productVersion: \"1.0\",\n        showBanner: unityShowBanner,\n      };\n\n      // By default, Unity keeps WebGL canvas render target size matched with\n      // the DOM size of the canvas element (scaled by window.devicePixelRatio)\n      // Set this to false if you want to decouple this synchronization from\n      // happening inside the engine, and you would instead like to size up\n      // the canvas DOM size and WebGL render target sizes yourself.\n      // config.matchWebGLToCanvasSize = false;\n\n      // If you would like all file writes inside Unity Application.persistentDataPath\n      // directory to automatically persist so that the contents are remembered when\n      // the user revisits the site the next time, uncomment the following line:\n      // config.autoSyncPersistentDataPath = true;\n      // This autosyncing is currently not the default behavior to avoid regressing\n      // existing user projects that might rely on the earlier manual\n      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be\n      // expected to change.\n\n      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {\n        // Mobile device style: fill the whole browser client area with the game canvas:\n\n        var meta = document.createElement('meta');\n        meta.name = 'viewport';\n        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';\n        document.getElementsByTagName('head')[0].appendChild(meta);\n        document.querySelector(\"#unity-container\").className = \"unity-mobile\";\n        canvas.className = \"unity-mobile\";\n\n        // To lower canvas resolution on mobile devices to gain some\n        // performance, uncomment the following line:\n        // config.devicePixelRatio = 1;\n\n\n      } else {\n        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:\n        canvas.style.width = \"960px\";\n        canvas.style.height = \"600px\";\n      }\n\n      document.querySelector(\"#unity-loading-bar\").style.display = \"block\";\n\n      var script = document.createElement(\"script\");\n      script.src = loaderUrl;\n      script.onload = () => {\n        createUnityInstance(canvas, config, (progress) => {\n          document.querySelector(\"#unity-progress-bar-full\").style.width = 100 * progress + \"%\";\n              }).then((unityInstance) => {\n                document.querySelector(\"#unity-loading-bar\").style.display = \"none\";\n                document.querySelector(\"#unity-fullscreen-button\").onclick = () => {\n                  unityInstance.SetFullscreen(1);\n                };\n\n              }).catch((message) => {\n                alert(message);\n              });\n            };\n\n      document.body.appendChild(script);\n\n    </script>",
+							"otherinfo": "No links have been found while there are scripts, which is an indication that this is a modern web application."
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>This is an informational alert and so no changes are required.</p>",
+					"otherinfo": "<p>No links have been found while there are scripts, which is an indication that this is a modern web application.</p>",
+					"reference": "",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "6"
+				},
+				{
+					"pluginid": "10015",
+					"alertRef": "10015",
+					"alert": "Re-examine Cache-control Directives",
+					"name": "Re-examine Cache-control Directives",
+					"riskcode": "0",
+					"confidence": "1",
+					"riskdesc": "Informational (Low)",
+					"desc": "<p>The cache-control header has not been set properly or is missing, allowing the browser and proxies to cache content. For static assets like css, js, or image files this might be intended, however, the resources should be reviewed to ensure that no sensitive content will be cached.</p>",
+					"instances":[ 
+						{
+							"id": "7",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "cache-control",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "0",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/robots.txt",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/robots.txt",
+							"method": "GET",
+							"param": "cache-control",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>For secure content, ensure the cache-control HTTP header is set with \"no-cache, no-store, must-revalidate\". If an asset should be cached consider setting the directives \"public, max-age, immutable\".</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#web-content-caching</p><p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control</p><p>https://grayduck.mn/2021/09/13/cache-control-recommendations/</p>",
+					"cweid": "525",
+					"wascid": "13",
+					"sourceid": "1"
+				},
+				{
+					"pluginid": "10049",
+					"alertRef": "10049-3",
+					"alert": "Storable and Cacheable Content",
+					"name": "Storable and Cacheable Content",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
+					"instances":[ 
+						{
+							"id": "18",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
+							"id": "5",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/TemplateData/favicon.ico",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/TemplateData\/favicon.ico",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
+							"id": "20",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/TemplateData/style.css",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/TemplateData\/style.css",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
+							"id": "6",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/robots.txt",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
+							"id": "9",
+							"uri": "https://agenda-edges-nav-ooo.trycloudflare.com/sitemap.xml",
+							"nodeName": "https:\/\/agenda-edges-nav-ooo.trycloudflare.com\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
+					"otherinfo": "<p>In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.</p>",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
+					"cweid": "524",
+					"wascid": "13",
+					"sourceid": "6"
+				}
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

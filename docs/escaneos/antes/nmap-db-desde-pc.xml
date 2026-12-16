@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Sun Nov 22 22:41:33 2026 as: /usr/bin/nmap -sT -Pn -sV -&#45;reason -p 22,80,443,3306,5432,6379,8000-8101,27017-27019,28017 -oA /data/nmap-db-desde-pc 100.97.170.85 -->
+<nmaprun scanner="nmap" args="/usr/bin/nmap -sT -Pn -sV -&#45;reason -p 22,80,443,3306,5432,6379,8000-8101,27017-27019,28017 -oA /data/nmap-db-desde-pc 100.97.170.85" start="1795387293" startstr="Sun Nov 22 22:41:33 2026" version="7.98" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="112" services="22,80,443,3306,5432,6379,8000-8101,27017-27019,28017"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1795387294" endtime="1795387306"><status state="up" reason="user-set" reason_ttl="0"/>
+<address addr="100.97.170.85" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="111">
+<extrareasons reason="no-response" count="111" proto="tcp" ports="80,443,3306,5432,6379,8000-8101,27017-27019,28017"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+</ports>
+<times srtt="227637" rttvar="336312" to="1572885"/>
+</host>
+<runstats><finished time="1795387306" timestr="Sun Nov 22 22:41:46 2026" summary="Nmap done at Sun Nov 22 22:41:46 2026; 1 IP address (1 host up) scanned in 13.33 seconds" elapsed="13.33" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

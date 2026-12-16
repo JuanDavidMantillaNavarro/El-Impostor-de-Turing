@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Sun Nov 22 22:41:33 2026 as: /usr/bin/nmap -sT -Pn -sV --reason -p 22,80,443,3306,5432,6379,8000-8101,27017-27019,28017 -oA /data/nmap-db-desde-pc 100.97.170.85
+Nmap scan report for 100.97.170.85
+Host is up, received user-set (0.23s latency).
+Not shown: 111 filtered tcp ports (no-response)
+PORT   STATE SERVICE REASON  VERSION
+22/tcp open  ssh     syn-ack OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov 22 22:41:46 2026 -- 1 IP address (1 host up) scanned in 13.33 seconds

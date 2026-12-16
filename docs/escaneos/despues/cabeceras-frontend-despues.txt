@@ -1,0 +1,35 @@
+﻿== / ==
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 25 Nov 2026 00:26:31 GMT
+Content-Type: text/html
+Content-Length: 5331
+Last-Modified: Tue, 24 Nov 2026 14:03:28 GMT
+Connection: keep-alive
+ETag: "6b059930-14d3"
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-tXR1KwjM7EmNDA+e+RGI6TwwRrX0anbz1EXY780oqnM=' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Resource-Policy: same-origin
+Accept-Ranges: bytes
+
+== /noexiste (404) ==
+HTTP/1.1 404 Not Found
+Server: nginx
+Date: Wed, 25 Nov 2026 00:26:31 GMT
+Content-Type: text/html
+Content-Length: 146
+Connection: keep-alive
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-tXR1KwjM7EmNDA+e+RGI6TwwRrX0anbz1EXY780oqnM=' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Embedder-Policy: require-corp
+Cross-Origin-Resource-Policy: same-origin
+
